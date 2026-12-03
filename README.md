@@ -31,6 +31,13 @@ The workflow comprises these steps:
 
 **Main output:** `data/merged_features/{species}/snv_structural_features_merged.tsv`
 
+## Interactive workflow guide
+
+Explore the proStAMP workflow, including inputs, commands, outputs,
+and interpretation:
+
+[Open the proStAMP guide](https://garcho44.github.io/snvs-annotation-pipeline/)
+
 ## Software and resources
 
 proStAMP integrates the following tools and reference resources. Please consult their repositories for documentation and appropriate software citations.
